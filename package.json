@@ -1,7 +1,7 @@
 {
-  "name": "spec-generator-mcp",
-  "version": "1.0.0",
-  "description": "MCP Server for generating specification documents (requirements and functional specs)",
+  "name": "evolution-mcp",
+  "version": "2.0.0",
+  "description": "MCP Server for creating apps with 4 dimensions (Existentiality, Historicity, Relationality, Irrationality) × Simplicity × Figma UI",
   "type": "module",
   "main": "dist/index.js",
   "scripts": {
